@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="temperatura.html">Temperatura</a>
+    <a href="tarefas.html">Tarefas</a>
+  </nav>
+
+  <h1>Nova Tarefa</h1>
+
+  <form id="formTarefa">
+    <input type="text" id="nome" placeholder="Nome da tarefa" required>
+
+    <input type="date" id="dataInicio" required>
+
+    <input type="date" id="dataFim" required>
+
+    <textarea id="descricao" placeholder="Descrição"></textarea>
+
+    <input type="text" id="imagem" placeholder="URL da imagem">
+
+    <button type="submit">Salvar</button>
+  </form>
+
+  <p id="mensagem"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
